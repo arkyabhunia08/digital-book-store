@@ -1,0 +1,91 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    margin:0; padding:0;
+    box-sizing: border-box;
+    outline: none; border:none;
+    text-transform: capitalize;
+    transition: all .2s linear;
+  }
+  
+  .containers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:10px;
+    
+    min-height: 100vh;
+    /* background: linear-gradient(90deg, #66b1d7 60%, #4bd0f1 40.1%); */
+  }
+  
+  .containers form{
+    padding:30px;
+    width:750px;
+    background-image: url(../img/paper/parchment.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 5px 10px rgba(0,0,0,.1);
+    border: solid 3px black;
+    border-radius: 2%;
+    height: auto;
+  }
+  
+  .containers form .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap:50px;
+  }
+  
+  .containers form .row .col{
+    flex:1 1 250px;
+  }
+  
+  .containers form .row .col .title{
+    font-size: 20px;
+    color:#a2a1a1;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+  }
+  
+  .containers form .row .col .inputBox{
+    margin:15px 0;
+  }
+  
+  .containers form .row .col .inputBox span{
+    margin-bottom: 10px;
+    display: block;
+  }
+  
+  .containers form .row .col .inputBox input{
+    width: 100%;
+    border:1px solid #ccc;
+    padding:10px 15px;
+    font-size: 15px;
+    text-transform: none;
+  }
+  
+  .containers form .row .col .inputBox input:focus{
+    border:1px solid #000;
+  }
+  
+  .containers form .row .col .flex{
+    display: flex;
+    gap:15px;
+  }
+  
+  .containers form .row .col .flex .inputBox{
+    margin-top: 10px;
+  }
+  
+  .containers form .submit-btn{
+    width: 100%;
+    padding:12px;
+    font-size: 17px;
+    background: rgb(16, 208, 144);
+    color:#fff;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  .containers form .submit-btn:hover{
+    background: #2eccc4;
+  }

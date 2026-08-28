@@ -1,0 +1,197 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+      
+        <title>Leaves</title>
+        <meta content="" name="description">
+        <meta content="" name="keywords">
+      
+        <!-- Favicons -->
+        <!-- <link href="assets/img/favicon.png" rel="icon">
+        <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"> -->
+        <link rel="shortcut icon" href="{% static '/assets/img/paper/favicon.ico' %}" type="image/x-icon">
+        <link rel="shortcut icon" href="{% static 'assets/img/paper/favicon.ico' %}" type="image/x-icon">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Amatic+SC:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+      
+        <!-- Vendor CSS Files -->
+        <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+        <link href="{% static 'assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+        <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+        <link href="{% static 'assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+        <link href="{% static 'assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+      
+        <!-- Template Main CSS File -->
+        <link href="{% static 'assets/css/main.css' %}" rel="stylesheet">
+        <link rel="stylesheet" href="{% static '/assets/css/ana.css' %}">
+      
+        <!-- =======================================================
+        * Template Name: Yummy
+        * Updated: Jan 30 2024 with Bootstrap v5.3.2
+        * Template URL: https://bootstrapmade.com/yummy-bootstrap-restaurant-website-template/
+        * Author: BootstrapMade.com
+        * License: https://bootstrapmade.com/license/
+        ======================================================== -->
+      </head>
+      
+      <body>
+      
+        <!-- ======= Header ======= -->
+        <header id="header" class="header fixed-top d-flex align-items-center">
+          <div class="container d-flex align-items-center justify-content-between">
+      
+            <a href="{%url 'home' %}" class="logo d-flex align-items-center me-auto me-lg-0">
+              <!-- Uncomment the line below if you also wish to use an image logo -->
+              <!-- <img src="assets/img/logo.png" alt=""> -->
+              <h1 style="display: inline;white-space: pre;">Leaves<span style="font-size: 40%; padding: 0; margin: 0%;vertical-align: bottom;position: absolute;bottom: 15%;left: 12vb;color: rgb(16, 208, 144);">one-stop fictoverse</span></h1>
+            </a>
+                
+            <nav id="navbar" class="navbar">
+              <ul>
+                <li><a href="{%url 'home' %}">Home</a></li>
+                <!-- <li><a href="#about">About</a></li> -->
+                <!-- <li><a href="#menu">Menu</a></li> -->
+                <li><a href="{%url 'home' %}">Offers</a></li>
+                <li><a href="{%url 'home' %}">Popular</a></li>
+                <li><a href="{%url 'home' %}">Top This Month</a></li>
+                <li class="dropdown"><a href="#"><span>Catalogue</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+                  <ul>
+                    <li><a href="#">Novels</a></li>
+                    <li class="dropdown"><a href="#"><span>Languages</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+                      <ul>
+                        <li><a href="#">English</a></li>
+                        <li><a href="#">Bengali</a></li>
+                        <li><a href="#">Translated</a></li>
+                      </ul>
+                    </li>
+                    <li class="dropdown"><a href="#"><span>Manga</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+                      <ul>
+                        <li><a href="#">Top</a></li>
+                        <li><a href="#">Shounen</a></li>
+                        <li><a href="#">Shoujo</a></li>
+                        <li><a href="#">Slice of Life</a></li>
+                        <li><a href="#">Manhwa</a></li>
+                      </ul>
+                    </li>
+                    <li class="dropdown"><a href="#"><span>Genres</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+                      <ul>
+                        <li><a href="#">Romance</a></li>
+                        <li><a href="#">Thriller</a></li>
+                        <li><a href="#">Fantasy</a></li>
+                        <li><a href="#">Detective</a></li>
+                        <li><a href="#">Comedy</a></li>
+                      </ul>
+                    </li>
+                    <!-- <li><a href="#">To Read</a></li>
+                    <li><a href="#">Cart</a></li> -->
+                    <li><a href="#">Profile</a></li>
+                  </ul>
+                </li>
+                <li><a href="{%url 'home' %}">Contact</a></li>
+              
+                <ul>
+                  <li class="dropdown" id="btn-book-a-table"><a href="#"><span style="color: #fff;">{{ request.user.username }}</span> <i class="bi bi-chevron-down dropdown-indicator-bold" style="color: #fff;"></i></a>
+                  <ul>
+                    <li><a href="{%url 'logout' %}">Logout</a></li>
+                  </ul>
+                </ul>
+                
+                
+              </ul>
+              <!-- </li> -->
+            </nav>
+            <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
+            <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
+      
+          </div>
+        </header>
+        <br>
+
+        <br>
+
+        <br>
+
+        <br>
+
+  <body style="background-image: url({% static '/assets/img/paper/bg5.jpg' %}); background-size: cover;
+  background-repeat: no-repeat;">
+    
+    <div class = "card-wrapper">
+      <div class = "card">
+        <!-- card left -->
+        <div class = "product-imgs">
+          <div class = "img-display">
+            <div class = "img-showcase">
+              <img src = "{{ product.image.url }}" style="border-radius: 1%;">
+             
+              
+            </div>
+        
+          </div>
+        </div>
+        <!-- card right -->
+        <div class = "product-content">
+            <br>
+            <br>
+            <br>
+
+          <h3 class = "product-title">{{ product.product_name }} </h3>
+          <!-- <a href = "path" class = "product-link"><strong>Discover the addictive world of the Twisted series from TikTok sensation, Ana Huang!
+            Read Twisted Love now for a brother's best friend romance. -->
+            
+           <P>{{ product.desc }}</p></strong></a>
+            <br>
+            <br>
+          <div class = "product-rating">
+            <i class = "fas fa-star"></i>
+            <i class = "fas fa-star"></i>
+            <i class = "fas fa-star"></i>
+            <i class = "fas fa-star"></i>
+            <i class = "fas fa-star-half-alt"></i>
+            <span>Rating:</span><span style="color: rgb(24, 236, 87);">&nbsp;4.7/5</span><span>&nbsp;(110)</span>
+          </div>
+
+          <br>
+          <br>
+
+
+          <div class = "product-price">
+           
+            <p class = "new-price">Price: <span>{{product.price}} </span></p>
+          </div>
+          <div class = "product-detail">
+            <!-- <h2>about this item: </h2>
+            <p> <strong> Twisted Love is a brother's best friend/opposites attract romance with a hint of suspense. It's book one in the Twisted series but can be read as a standalone.</strong></p> -->
+            
+            <ul>
+            
+              <li>Available:<span>&nbsp;in stock</span></li>
+              <li>Category: <span>book</span></li>
+              <li>Shipping Area: <span>All over the world</span></li>
+              <li>Shipping Fee: <span>Free</span></li>
+            </ul>
+          </div>
+
+          <div class = "purchase-info">Qty:
+            
+            
+            <a href="{% url 'placeorder' product.id %}"><button type = "button" class = "btn">Buy now</button></a>
+          </div>
+
+         
+        
+          
+        
+      </div>
+    </div>
+
+    
+    
+  </body>
+</html>
